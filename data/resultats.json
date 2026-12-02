@@ -1,6 +1,28 @@
 {
- "maj": "2026-11-30",
+ "maj": "2026-12-02",
  "concours": [
+  {
+   "nom": "Concours Salle Challans",
+   "format": "Tir à 18m (2X18M)",
+   "dates": "28 et 29 novembre 2026",
+   "fin": "2026-11-29",
+   "totalArchers": 138,
+   "source": "Source : classement officiel FFTA du 1 décembre 2026",
+   "groupes": [
+    {
+     "arc": "poulies",
+     "titre": "Senior 2 Homme",
+     "lignes": [
+      [
+       "Jean Christian BERNARD",
+       3,
+       566
+      ]
+     ]
+    }
+   ],
+   "id": "https://extranet.ffta.fr/pdfresultats/2026/S_1285113_20261128_78990.pdf"
+  },
   {
    "nom": "Concours Salle",
    "format": "Tir à 18m (2X18M)",
