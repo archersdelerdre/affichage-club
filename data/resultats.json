@@ -1,6 +1,161 @@
 {
- "maj": "2026-12-06",
+ "maj": "2026-12-07",
  "concours": [
+  {
+   "nom": "Salle",
+   "format": "Tir à 18m (2X18M)",
+   "dates": "5 et 6 décembre 2026",
+   "fin": "2026-12-06",
+   "totalArchers": 200,
+   "source": "Source : classement officiel FFTA du 6 décembre 2026",
+   "groupes": [
+    {
+     "arc": "classique",
+     "titre": "U15 Homme",
+     "lignes": [
+      [
+       "Raphaël SEROC",
+       5,
+       459
+      ]
+     ]
+    },
+    {
+     "arc": "classique",
+     "titre": "U18 Femme",
+     "lignes": [
+      [
+       "Angèle CHALET",
+       4,
+       396
+      ]
+     ]
+    },
+    {
+     "arc": "classique",
+     "titre": "U21 Femme",
+     "lignes": [
+      [
+       "Julia MANOUKIAN",
+       4,
+       464
+      ]
+     ]
+    },
+    {
+     "arc": "classique",
+     "titre": "Senior 1 Femme",
+     "lignes": [
+      [
+       "Clarisse KERLEAU",
+       4,
+       525
+      ],
+      [
+       "Loane CHALET",
+       6,
+       512
+      ],
+      [
+       "Fiona ROHOU",
+       10,
+       500
+      ]
+     ]
+    },
+    {
+     "arc": "classique",
+     "titre": "Senior 1 Homme",
+     "lignes": [
+      [
+       "Cyril CHOLLET",
+       1,
+       550
+      ],
+      [
+       "Alexandre CHAIGNE",
+       8,
+       527
+      ]
+     ]
+    },
+    {
+     "arc": "classique",
+     "titre": "Senior 2 Homme",
+     "lignes": [
+      [
+       "Stephane FLORENTIN",
+       1,
+       564
+      ],
+      [
+       "Benjamin DELPHIN",
+       5,
+       547
+      ],
+      [
+       "Gregory FOURMEAU",
+       14,
+       520
+      ],
+      [
+       "Emmanuel PUBERT",
+       24,
+       494
+      ],
+      [
+       "Vincent MANOUKIAN",
+       28,
+       474
+      ]
+     ]
+    },
+    {
+     "arc": "classique",
+     "titre": "Senior 3 Homme",
+     "lignes": [
+      [
+       "Jacques PERROCHAT",
+       8,
+       476
+      ]
+     ]
+    },
+    {
+     "arc": "poulies",
+     "titre": "Senior 2 Homme",
+     "lignes": [
+      [
+       "Romain CORMIER",
+       3,
+       571
+      ],
+      [
+       "Ioan LE GUE",
+       6,
+       565
+      ]
+     ]
+    },
+    {
+     "arc": "nu",
+     "titre": "Seniors Homme",
+     "lignes": [
+      [
+       "Jonas ROUSSEL",
+       10,
+       271
+      ],
+      [
+       "Valentin BLONDEL",
+       11,
+       237
+      ]
+     ]
+    }
+   ],
+   "id": "https://extranet.ffta.fr/pdfresultats/2026/S_1244044_20261205_77422.pdf"
+  },
   {
    "nom": "Concours Salle Challans",
    "format": "Tir à 18m (2X18M)",
