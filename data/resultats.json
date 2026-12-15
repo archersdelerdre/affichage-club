@@ -1,6 +1,120 @@
 {
- "maj": "2026-12-13",
+ "maj": "2026-12-15",
  "concours": [
+  {
+   "nom": "Noel Hiver 2026",
+   "format": "Tir à 18m (2X18M)",
+   "dates": "13 décembre 2026",
+   "fin": "2026-12-13",
+   "totalArchers": 136,
+   "source": "Source : classement officiel FFTA du 14 décembre 2026",
+   "groupes": [
+    {
+     "arc": "classique",
+     "titre": "Senior 1 Femme",
+     "lignes": [
+      [
+       "Agathe LAGRENADE",
+       3,
+       503
+      ]
+     ]
+    },
+    {
+     "arc": "classique",
+     "titre": "Senior 2 Homme",
+     "lignes": [
+      [
+       "Benjamin DELPHIN",
+       2,
+       552
+      ],
+      [
+       "Fabian BUSSONNIERE",
+       3,
+       536
+      ],
+      [
+       "Emmanuel PUBERT",
+       7,
+       521
+      ]
+     ]
+    },
+    {
+     "arc": "classique",
+     "titre": "Senior 3 Homme",
+     "lignes": [
+      [
+       "Jacques PERROCHAT",
+       4,
+       496
+      ],
+      [
+       "Bruno LEMOINE",
+       7,
+       486
+      ]
+     ]
+    }
+   ],
+   "id": "https://extranet.ffta.fr/pdfresultats/2026/S_1244022_20261213_80157.pdf"
+  },
+  {
+   "nom": "Concour Salle 2026",
+   "format": "Tir à 18m (2X18M)",
+   "dates": "12 et 13 décembre 2026",
+   "fin": "2026-12-13",
+   "totalArchers": 143,
+   "source": "Source : classement officiel FFTA du 13 décembre 2026",
+   "groupes": [
+    {
+     "arc": "classique",
+     "titre": "U18 Femme",
+     "lignes": [
+      [
+       "Angèle CHALET",
+       4,
+       340
+      ]
+     ]
+    },
+    {
+     "arc": "classique",
+     "titre": "Senior 1 Femme",
+     "lignes": [
+      [
+       "Loane CHALET",
+       4,
+       505
+      ]
+     ]
+    }
+   ],
+   "id": "https://extranet.ffta.fr/pdfresultats/2026/S_1249050_20261212_77326.pdf"
+  },
+  {
+   "nom": "Tir en Salle",
+   "format": "ARCHERS DES TROIS LYS",
+   "dates": "12 et 13 décembre 2026",
+   "fin": "2026-12-13",
+   "totalArchers": 182,
+   "source": "Source : classement officiel FFTA du 14 décembre 2026",
+   "groupes": [
+    {
+     "arc": "nu",
+     "titre": "Seniors Homme",
+     "lignes": [
+      [
+       "Nicolas MARTEL",
+       4,
+       381
+      ]
+     ]
+    }
+   ],
+   "id": "https://extranet.ffta.fr/pdfresultats/2026/S_0875022_20261212_78537.pdf"
+  },
   {
    "nom": "Salle",
    "format": "Tir à 18m (2X18M)",
