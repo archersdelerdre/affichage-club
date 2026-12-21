@@ -1,6 +1,66 @@
 {
- "maj": "2026-12-20",
+ "maj": "2026-12-21",
  "concours": [
+  {
+   "nom": "Selectif Salle 2027",
+   "format": "Tir à 18m (2X18M)",
+   "dates": "19 et 20 décembre 2026",
+   "fin": "2026-12-20",
+   "totalArchers": 141,
+   "source": "Source : classement officiel FFTA du 20 décembre 2026",
+   "groupes": [
+    {
+     "arc": "classique",
+     "titre": "U18 Femme",
+     "lignes": [
+      [
+       "Angèle CHALET",
+       5,
+       392
+      ]
+     ]
+    },
+    {
+     "arc": "classique",
+     "titre": "Senior 1 Femme",
+     "lignes": [
+      [
+       "Clarisse KERLEAU",
+       2,
+       503
+      ],
+      [
+       "Loane CHALET",
+       5,
+       484
+      ]
+     ]
+    },
+    {
+     "arc": "classique",
+     "titre": "Senior 1 Homme",
+     "lignes": [
+      [
+       "Alexandre CHAIGNE",
+       4,
+       551
+      ]
+     ]
+    },
+    {
+     "arc": "poulies",
+     "titre": "Senior 2 Homme",
+     "lignes": [
+      [
+       "Damien LETULLE",
+       8,
+       525
+      ]
+     ]
+    }
+   ],
+   "id": "https://extranet.ffta.fr/pdfresultats/2026/S_1244027_20261219_78239.pdf"
+  },
   {
    "nom": "Noel Hiver 2026",
    "format": "Tir à 18m (2X18M)",
