@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-22",
+ "maj": "2026-12-23",
  "concours": [
   {
    "nom": "Selectif Salle 2027",
@@ -60,6 +60,28 @@
     }
    ],
    "id": "https://extranet.ffta.fr/pdfresultats/2026/S_1244027_20261219_78239.pdf"
+  },
+  {
+   "nom": "Selectif Salle 2027",
+   "format": "Para-tir à l'arc à 18m",
+   "dates": "19 et 20 décembre 2026",
+   "fin": "2026-12-20",
+   "totalArchers": 3,
+   "source": "Source : classement officiel FFTA du 22 décembre 2026",
+   "groupes": [
+    {
+     "arc": "autre",
+     "titre": "W1 Scratch Mixte",
+     "lignes": [
+      [
+       "Damien LETULLE",
+       1,
+       525
+      ]
+     ]
+    }
+   ],
+   "id": "https://extranet.ffta.fr/pdfresultats/2026/I_1244027_20261219_81868.pdf"
   },
   {
    "nom": "Noel Hiver 2026",
